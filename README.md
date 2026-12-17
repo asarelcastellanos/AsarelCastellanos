@@ -1,20 +1,16 @@
 # Hi, I'm Asarel
 
-I'm a data analyst and engineer in Los Angeles, with an economics degree from Cal Poly San Luis Obispo and a software background. Most recently, at Arrow, I designed the catalog data model for an equipment marketplace with 41,000+ models and used an LLM to cut seller onboarding from days to under an hour.
+I'm a backend and data engineer in Los Angeles. I earned my B.S. in Economics from Cal Poly SLO, where I concentrated in Quantitative Analysis.
 
-I'm open to data analyst, BI, and analytics engineering roles in Los Angeles, remote, or somewhere I'd relocate for.
+## Shipped
 
-## What I'm building
+[HowLate.LA](https://github.com/asarelcastellanos/howlate.la) — I spent the first 21 years of my life getting around LA on public transit. I built HowLate.LA to answer a question I had as a rider. How often do Metro buses and trains actually run on time? The pipeline collects about 25 million GPS updates a day and compares them with Metro's published schedules.
 
-- [howlate.la](https://github.com/asarelcastellanos/howlate.la) records every LA Metro bus and train position and grades each day against the timetable, so riders can see which lines run late and when. It has collected data since August 2026 and runs a daily grading job on Google Cloud. The public site is next.
-- [Studio 201](https://github.com/asarelcastellanos/studio-201) is my Claude Code plugin for solo developers who want to plan, build, and review software with a team of coding agents.
-- [asarelcastellanos.com](https://github.com/asarelcastellanos/asarelcastellanos.com) is my portfolio site, built with SvelteKit and hosted on Vercel.
+## Currently building
 
-## Earlier work
-
-- [calpolyshpe.org](https://github.com/calpolyshpe/calpolyshpe.org), the website for Cal Poly SHPE, built with Next.js and Tailwind CSS.
-- [BLOCKTALK](https://github.com/asarelcastellanos/BLOCKTALK), my final project for Snap Academies 2022.
+- **Studio 201** is where I keep my coding workflows and experiment with ways to get better results in less time using Claude Code, Codex, and Gemini.
+- **SettleIn** lets you pick the apps you want on a new Mac and install them with one download. No terminal required.
 
 ## Find me
 
-[asarelcastellanos.com](https://asarelcastellanos.com) · [LinkedIn](https://www.linkedin.com/in/asarelcastellanos/)
+[asarelcastellanos.com](https://asarelcastellanos.com) · [LinkedIn](https://www.linkedin.com/in/asarelcastellanos/) · [X (Twitter)](https://x.com/asarelathome)
